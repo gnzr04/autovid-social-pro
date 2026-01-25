@@ -24,17 +24,27 @@ export default function Home() {
           <option>Story + Twist</option>
         </select>
 
-       <button
-  onClick={() => alert("Generate video sedang diproses...")}
->
-  Generate Video
-</button>
+       export default function Home() {
+  return (
+    <div style={{ padding: 40 }}>
+      <h1>AutoVid Social Pro</h1>
 
-<button
-  onClick={() => alert("Upload ke media sosial dimulai...")}
->
-  Upload
-</button>
+      <button
+        onClick={() => alert("Generate video diklik")}
+        style={{ marginRight: 10 }}
+      >
+        Generate Video
+      </button>
+
+      <button
+        onClick={() => alert("Upload diklik")}
+      >
+        Upload
+      </button>
+    </div>
+  );
+}
+
 
       </div>
     </div>
@@ -62,4 +72,5 @@ function btn() {
     border: "none"
   };
 }
+
 
