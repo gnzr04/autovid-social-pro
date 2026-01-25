@@ -24,10 +24,18 @@ export default function Home() {
           <option>Story + Twist</option>
         </select>
 
-        <button style={btn()}>⚡ Generate Video AI</button>
-        <button style={{ ...btn(), background: "#2563eb" }}>
-          ☁️ Auto Upload Semua Platform
-        </button>
+       <button
+  onClick={() => alert("Generate video sedang diproses...")}
+>
+  Generate Video
+</button>
+
+<button
+  onClick={() => alert("Upload ke media sosial dimulai...")}
+>
+  Upload
+</button>
+
       </div>
     </div>
   );
@@ -54,3 +62,4 @@ function btn() {
     border: "none"
   };
 }
+
